@@ -20,7 +20,6 @@ LEJEND is a desktop interface for running three-dimensional Lennard–Jones mole
 - cubic box size: Length of the simulation box along each Cartesian direction (x, y, and z).
 ***
 # Boundary conditions:
-
 - PBC: Periodic boundary conditions with the minimum-image convention.
 - SBX: Reflective solid-box boundary conditions. For PBC, the cutoff must not exceed half the smallest box length. The simulation uses a shifted-force Lennard–Jones potential.
 ***
