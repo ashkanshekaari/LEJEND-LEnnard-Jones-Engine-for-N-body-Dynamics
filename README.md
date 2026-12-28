@@ -19,17 +19,17 @@ LEJEND is a desktop interface for running three-dimensional Lennard–Jones mole
 - cutoff radius: Interaction cutoff distance used to limit the computational cost of pairwise interactions.
 - cubic box size: Length of the simulation box along each Cartesian direction (x, y, and z).
 ***
-# Boundary conditions:
+**Boundary conditions:**
 - PBC: Periodic boundary conditions with the minimum-image convention.
 - SBX: Reflective solid-box boundary conditions. For PBC, the cutoff must not exceed half the smallest box length. The simulation uses a shifted-force Lennard–Jones potential.
 ***
-# Execution:
+**Execution:**
 - Select the simulation parameters.
 - Select PBC or SBX.
 - Select an installed Fortran compiler.
 - Press Run. LEJEND compiles the MD and MSD programs, runs the simulation, and places the output files in the RESULTS directory.
 ***
-# Output files:
+**Output files:**
 - pos.xyz: contains Cartesian atomic positions, readable by XMakemol visualizer.
 - tpz.out: contains step, time, temperature, pressure and compressibility.
 - kpe.out: contains step, time, kinetic, potential, and total energies.
@@ -37,12 +37,12 @@ LEJEND is a desktop interface for running three-dimensional Lennard–Jones mole
 - msd.out: Average mean-squared displacement of the whole system.
 - tpz.out, kpe.out, and msd.out contain columns if data and can be plotted using plotter applications like Gnuplot.
 ***
-# Requirements:
+**Requirements:**
 - Linux
 - Python 3
 - gfortran or ifort
 ***
-### How to run
+**How to run:**
 Make the executable file runnable and launch the application:
 ```bash
 chmod +x LEJEND.x
@@ -50,7 +50,7 @@ chmod +x LEJEND.x
 ```
 Alternatively, right-click the `LEJEND.x` file and select **Execute** to launch the application.
 ***
-# Units:
+**Units:**
 LEJEND uses the reduced Lennard–Jones unit system. The computed quantities are expressed in terms of the characteristic length scale \(\sigma\), energy scale \(\varepsilon\), particle mass \(m\), and Boltzmann constant \(k_B\).
 
 | Quantity | Reduced Unit | Physical Unit |
@@ -87,7 +87,7 @@ where the characteristic time is:
 
 For the standard reduced-unit convention, \(m^* = \sigma^* = \varepsilon^* = k_B^* = 1\).
 ***
-### Theory, citation, and acknowledgement
+**Theory, citation, and acknowledgement:**
 In case you use LEJEND in your research, PLEASE cite the following
 work:
 
@@ -95,7 +95,7 @@ A. Shekaari, M. Jafari, A concise introduction to molecular dynamics simulation:
 
 https://doi.org/10.48550/arXiv.2103.16944
 ***
-### Video Tutorial
+**Video Tutorial:**
 Watch the following video to learn how to use LEJEND.x:
 
 [How_to_Run](https://github.com/ashkanshekaari/LEJEND-LEnnard-Jones-Engine-for-N-body-Dynamics/issues/2#issue-7341080697)
