@@ -3,7 +3,7 @@ LEJEND is a desktop interface for running three-dimensional Lennard–Jones mole
 
 
 ***
-# OVERVIEW:
+# Overview:
 
 LEJEND is a desktop interface for running a three-dimensional Lennard–Jones molecular-dynamics simulation.
 
@@ -12,7 +12,7 @@ LEJEND is a desktop interface for running a three-dimensional Lennard–Jones mo
 Developed by Ashkan Shekaari
 ORCID: https://orcid.org/0000-0002-7434-467X
 ***
-# SIMULATION PARAMETERS:
+# Simulation parameters:
 - num. of steps: Total number of integration steps.
 - num. of atoms: Number of particles in the system.
 - timestep: Integration timestep in reduced Lennard–Jones units.
@@ -23,18 +23,18 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 - cutoff radius: Interaction cutoff distance used to limit the computational cost of pairwise interactions.
 - cubic box size: Length of the simulation box along each Cartesian direction (x, y, and z).
 ***
-# BOUNDARY CONDITIONS:
+# Boundary conditions:
 
 - PBC: Periodic boundary conditions with the minimum-image convention.
 - SBX: Reflective solid-box boundary conditions. For PBC, the cutoff must not exceed half the smallest box length. The simulation uses a shifted-force Lennard–Jones potential.
 ***
-# EXECUTION:
+# Execution:
 - Select the simulation parameters.
 - Select PBC or SBX.
 - Select an installed Fortran compiler.
 - Press Run. LEJEND compiles the MD and MSD programs, runs the simulation, and places the output files in the RESULTS directory.
 ***
-# OUTPUT FILES:
+# Output files:
 - pos.xyz: contains Cartesian atomic positions, readable by XMakemol visualizer.
 - tpz.out: contains step, time, temperature, pressure and compressibility.
 - kpe.out: contains step, time, kinetic, potential, and total energies.
@@ -42,17 +42,51 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 - msd.out: Average mean-squared displacement of the whole system.
 - tpz.out, kpe.out, and msd.out contain columns if data and can be plotted using plotter applications like Gnuplot.
 ***
-# REQUIREMENTS:
+# Requirements:
 
 - Linux
 - Python 3
 - gfortran or ifort
 ***
-# UNITS:
+# Units:
 
-The code uses reduced Lennard–Jones units. The characteristic time scale is tau = sigma * sqrt(mass/epsilon). The implementation sets the particle mass to one. The reported time is therefore expressed in the corresponding reduced time unit.
+LEJEND uses the reduced Lennard–Jones unit system. The computed quantities are expressed in terms of the characteristic length scale \(\sigma\), energy scale \(\varepsilon\), particle mass \(m\), and Boltzmann constant \(k_B\).
+
+| Quantity | Reduced Unit | Physical Unit |
+|---|---|---|
+| Time | \(t^*\) | \(\tau = \sigma\sqrt{m/\varepsilon}\) |
+| Energy | \(E^*\) | \(\varepsilon\) |
+| Pressure | \(P^*\) | \(\varepsilon/\sigma^3\) |
+| Mean Squared Displacement (MSD) | \(\mathrm{MSD}^*\) | \(\sigma^2\) |
+| Position | \(r^*\) | \(\sigma\) |
+| Temperature | \(T^*\) | \(\varepsilon/k_B\) |
+
+The reduced quantities are defined as:
+
+\[
+t^* = \frac{t}{\tau}, \qquad
+E^* = \frac{E}{\varepsilon}
+\]
+
+\[
+P^* = \frac{P\sigma^3}{\varepsilon}, \qquad
+\mathrm{MSD}^* = \frac{\mathrm{MSD}}{\sigma^2}
+\]
+
+\[
+r^* = \frac{r}{\sigma}, \qquad
+T^* = \frac{k_B T}{\varepsilon}
+\]
+
+where the characteristic time is:
+
+\[
+\tau = \sigma\sqrt{\frac{m}{\varepsilon}}
+\]
+
+For the standard reduced-unit convention, \(m^* = \sigma^* = \varepsilon^* = k_B^* = 1\).
 ***
-# CITATION AND ACKNOWLEDGEMENT:
+# Citation and acknowledgement:
 
 In case you use LEJEND in your research, PLEASE cite the following
 work:
