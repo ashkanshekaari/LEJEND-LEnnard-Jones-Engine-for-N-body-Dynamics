@@ -8,7 +8,7 @@ LEJEND is a desktop interface for running three-dimensional Lennard–Jones mole
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
 **License:** CC BY-ND 4.0 
 ***
-# Simulation parameters:
+**Simulation parameters:**
 - num. of steps: Total number of integration steps.
 - num. of atoms: Number of particles in the system.
 - timestep: Integration timestep in reduced Lennard–Jones units.
