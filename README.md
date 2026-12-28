@@ -1,16 +1,12 @@
 ### LEJEND (LEnnard-Jones Engine for N-body Dynamics)
 LEJEND is a desktop interface for running three-dimensional Lennard–Jones molecular dynamics simulations.
 
+[![https://doi.org/10.5281/zenodo.25728460](https://doi.org/10.5281/zenodo.25728460.svg)](https://doi.org/10.5281/zenodo.25728460)
 
-***
-# Overview:
-
-LEJEND is a desktop interface for running a three-dimensional Lennard–Jones molecular-dynamics simulation.
-
-- Version: 1.0.0
-
-Developed by Ashkan Shekaari
-ORCID: https://orcid.org/0000-0002-7434-467X
+**Version:** 1.0.0  
+**Developer:** Ashkan Shekaari  
+**ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
+**License:** CC BY-ND 4.0 
 ***
 # Simulation parameters:
 - num. of steps: Total number of integration steps.
@@ -43,13 +39,19 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 - tpz.out, kpe.out, and msd.out contain columns if data and can be plotted using plotter applications like Gnuplot.
 ***
 # Requirements:
-
 - Linux
 - Python 3
 - gfortran or ifort
 ***
+### How to run
+Make the executable file runnable and launch the application:
+```bash
+chmod +x LEJEND.x
+./LEJEND.x
+```
+Alternatively, right-click the `LEJEND.x` file and select **Execute** to launch the application.
+***
 # Units:
-
 LEJEND uses the reduced Lennard–Jones unit system. The computed quantities are expressed in terms of the characteristic length scale \(\sigma\), energy scale \(\varepsilon\), particle mass \(m\), and Boltzmann constant \(k_B\).
 
 | Quantity | Reduced Unit | Physical Unit |
@@ -86,11 +88,16 @@ where the characteristic time is:
 
 For the standard reduced-unit convention, \(m^* = \sigma^* = \varepsilon^* = k_B^* = 1\).
 ***
-# Citation and acknowledgement:
-
+### Theory, citation, and acknowledgement
 In case you use LEJEND in your research, PLEASE cite the following
 work:
 
 A. Shekaari, M. Jafari, A concise introduction to molecular dynamics simulation: theory and programming, arXiv:2103.16944.
 
 https://doi.org/10.48550/arXiv.2103.16944
+***
+### Video Tutorial
+Watch the following video to learn how to use LEJEND.x:
+
+[How_to_Run](https://github.com/ashkanshekaari/LEJEND-LEnnard-Jones-Engine-for-N-body-Dynamics/issues/2#issue-7341080697)
+[How_to_Visualize](https://github.com/ashkanshekaari/LEJEND-LEnnard-Jones-Engine-for-N-body-Dynamics/issues/1#issue-7341005403)
