@@ -41,6 +41,7 @@ LEJEND is a desktop interface for running three-dimensional Lennard–Jones mole
 - Linux
 - Python 3
 - gfortran or ifort
+- XMakemol (only for visualization)
 ***
 **How to run:**
 Make the executable file runnable and launch the application:
